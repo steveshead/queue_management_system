@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+    <defs>
+        <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+
+    <!-- Background circle -->
+    <circle cx="50" cy="50" r="48" fill="url(#grad)"/>
+
+    <!-- Queue icon - three people -->
+    <g fill="white" opacity="0.9">
+        <!-- Person 1 -->
+        <circle cx="35" cy="35" r="8"/>
+        <path d="M 35 45 Q 28 48 28 55 L 42 55 Q 42 48 35 45 Z"/>
+
+        <!-- Person 2 -->
+        <circle cx="50" cy="45" r="9"/>
+        <path d="M 50 56 Q 42 59 42 67 L 58 67 Q 58 59 50 56 Z"/>
+
+        <!-- Person 3 -->
+        <circle cx="65" cy="35" r="8"/>
+        <path d="M 65 45 Q 58 48 58 55 L 72 55 Q 72 48 65 45 Z"/>
+    </g>
+
+    <!-- Number indicator -->
+    <circle cx="75" cy="25" r="12" fill="#38ef7d"/>
+    <text x="75" y="30" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#155724" text-anchor="middle">#</text>
+</svg>
